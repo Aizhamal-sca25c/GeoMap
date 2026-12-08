@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoMap - Explore the World</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Geo<span>Map</span></div>
+        <p>Explore the world around you</p>
+    </header>
+
+    <main class="container">
+
+        <section class="sidebar">
+
+            <h1>Find a place</h1>
+            <p class="subtitle">Discover locations around the world.</p>
+
+            <form id="searchForm">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search city or address..."
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <button id="locationBtn" class="location-btn">
+                Find My Location
+            </button>
+
+            <div id="message"></div>
+
+            <div class="info-card">
+                <h2>Location Details</h2>
+                <p><strong>Place:</strong> <span id="placeName">Not selected</span></p>
+                <p><strong>Latitude:</strong> <span id="latitude">--</span></p>
+                <p><strong>Longitude:</strong> <span id="longitude">--</span></p>
+            </div>
+
+        </section>
+
+        <section class="map-section">
+            <div id="map"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GeoMap © 2026 | Powered by OpenStreetMap</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
